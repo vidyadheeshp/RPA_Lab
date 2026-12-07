@@ -1,0 +1,6 @@
+{
+  "Name": "PDFAutomation",
+  "ProjectType": "Process",
+  "Description": "Extracting RPA syllabi",
+  "MainFile": "Main.xaml"
+}
